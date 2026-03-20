@@ -1,6 +1,6 @@
 # Amardeep Singh
 
-**Senior QA Automation Engineer → Data Engineer** · 16 years · FinTech & Capital Markets
+**Senior QA Automation Engineer | Transitioning to Data Engineering** · 16 years · FinTech & Capital Markets
 
 📍 Krakow, Poland · [LinkedIn](https://www.linkedin.com/in/amardeep-singh-920622a5/) · [amar212b@gmail.com](mailto:amar212b@gmail.com)
 
@@ -12,6 +12,8 @@ Expanding into Data Engineering with 5 end-to-end cloud pipelines on Azure and M
 ---
 
 ## Data Engineering Projects
+
+> Self-directed portfolio projects — Azure DP-203 certified. Built end-to-end using medallion architecture, real datasets, and CI/CD. Backed by 8 years of ETL & data pipeline testing at Fidelity (B-One/Factset, SQL, Control-M, Python DB testing).
 
 | Project | Stack | |
 |---|---|---|
@@ -41,4 +43,4 @@ Azure DP-203 · AZ-900 · DP-900 · Databricks GenAI · Google Cloud GenAI Leade
 
 ---
 
-*16 years of making sure software works. Now also making sure data flows.*
+*16 years of making sure software works. Now learning to make data flow too.*
